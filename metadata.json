@@ -1,0 +1,5 @@
+{
+  "name": "Git Internals Visualizer",
+  "description": "A web application to visualize Git's internal Directed Acyclic Graph (DAG) of objects (blobs, trees, commits) as you make commits. Built with React and React Flow.",
+  "requestFramePermissions": []
+}
